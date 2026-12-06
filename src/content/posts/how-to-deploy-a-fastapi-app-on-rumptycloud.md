@@ -10,7 +10,7 @@ coverWidth: 1200
 coverHeight: 630
 card: "/journal/img/fastapi-app-card.webp"
 hero: "/journal/img/fastapi-app-hero.webp"
-coverAlt: "A cream terminal window showing a Python snippet flowing into a cloud, with an orange check mark, on a blue Journal background"
+coverAlt: "A cream code window connected to an orange square that branches out to three lime endpoints, on a blue Journal background"
 tags:
   - "FastAPI"
   - "Python"

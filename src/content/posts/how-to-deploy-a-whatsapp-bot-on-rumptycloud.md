@@ -10,7 +10,7 @@ coverWidth: 1200
 coverHeight: 630
 card: "/journal/img/whatsapp-bot-card.webp"
 hero: "/journal/img/whatsapp-bot-hero.webp"
-coverAlt: "A cream chat bubble carrying a green message to a small orange bot, with a reply line looping back, on a blue Journal background"
+coverAlt: "A cream chat bubble linked to an orange bot that sends a reply bubble back, on a blue Journal background"
 tags:
   - "WhatsApp"
   - "Bots"
