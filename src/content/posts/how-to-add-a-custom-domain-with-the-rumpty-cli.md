@@ -10,7 +10,7 @@ coverWidth: 1200
 coverHeight: 630
 card: "/journal/img/cli-domains-card.webp"
 hero: "/journal/img/cli-domains-hero.webp"
-coverAlt: "A cream globe and address bar connected by a white line to an orange server block, on a blue Journal background"
+coverAlt: "A cream globe above an address bar, routed by a white line to an orange VM, on a blue Journal background"
 tags:
   - "CLI"
   - "Domains"
