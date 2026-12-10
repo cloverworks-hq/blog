@@ -10,7 +10,7 @@ coverWidth: 1200
 coverHeight: 630
 card: "/journal/img/cli-getting-started-card.webp"
 hero: "/journal/img/cli-getting-started-hero.webp"
-coverAlt: "A cream terminal window with command lines connected by a white line to an orange server block, on a blue Journal background"
+coverAlt: "A cream terminal window connected by white lines to an orange VM and a cream storage block, on a blue Journal background"
 tags:
   - "CLI"
   - "Getting Started"
