@@ -138,7 +138,7 @@ The same goes for `vm ls`, `billing`, `audit ls` and the rest, and `rumpty versi
 
 ## Wrapping up
 
-That is the whole shape of the CLI: one binary, your OS keychain for secrets, the same verbs across VMs, databases, buckets and deployments, and JSON wherever a script might be listening. Start with `login`, `vm ls` and `ssh`, and add the rest as you need them. The full command reference lives at [docs.rumptycloud.com](https://docs.rumptycloud.com/cli/introduction).
+That is the whole shape of the CLI: one binary, your OS keychain for secrets, the same verbs across VMs, databases, buckets and deployments, and JSON wherever a script might be listening. Start with `login`, `vm ls` and `ssh`, and add the rest as you need them. The full command reference lives at [rumptycloud.com/docs](https://rumptycloud.com/docs/cli/introduction).
 ## About the author
 
 John Chinedu Enechukwu is a web3 builder, community leader and technical writer based in Nigeria. He is the founder of NextChain, a community that has onboarded more than 200 young Africans into emerging technology, the host of the weekly X Spaces show Encrypt*d Conversations, and the co-founder and CTO of PoulCheck, a WhatsApp-first AI screening service for Nigerian poultry farmers. He organizes tech events across Nigeria and writes about web3, AI and the tools builders actually use as [@The_Real_EJC](https://x.com/The_Real_EJC) on X.

@@ -205,7 +205,7 @@ If you're unsure, start with **Micro** — it's inexpensive, and you can move to
 
 > **Ephemeral Trial** is meant for quick testing, not production. It runs for up to 3 days, then the VM and its root disk are **permanently deleted** — back up anything you need. Only **one active ephemeral VM** is allowed per account at a time.
 
-> Plans cannot be changed in place. To move a workload to a different plan, take a [snapshot](https://docs.rumptycloud.com/virtual-machines/snapshots) of the VM, then create a new VM from that snapshot and select the new plan during creation.
+> Plans cannot be changed in place. To move a workload to a different plan, take a [snapshot](https://rumptycloud.com/docs/virtual-machines/snapshots) of the VM, then create a new VM from that snapshot and select the new plan during creation.
 
 ## Managing your VM
 
@@ -260,4 +260,4 @@ This cannot be undone. Attached volumes are detached but **not** deleted — the
 
 ## Conclusion
 
-You now have a running Linux VM on RumptyCloud, connected over SSH through the Rumpty CLI. From here you can install packages, run services, attach [persistent volumes](https://docs.rumptycloud.com/volumes/introduction) for stateful data, or ship builds straight to the VM with the [Deploy](https://docs.rumptycloud.com/virtual-machines/deploy) tab. Every control you used here — creation, connection, snapshots, firewall, and cleanup — stays on the VM detail page, so spinning up your next machine takes just a few clicks.
+You now have a running Linux VM on RumptyCloud, connected over SSH through the Rumpty CLI. From here you can install packages, run services, attach [persistent volumes](https://rumptycloud.com/docs/volumes/introduction) for stateful data, or ship builds straight to the VM with the [Deploy](https://rumptycloud.com/docs/virtual-machines/deploy) tab. Every control you used here — creation, connection, snapshots, firewall, and cleanup — stays on the VM detail page, so spinning up your next machine takes just a few clicks.

@@ -20,7 +20,7 @@ draft: false
 
 RumptyCloud buckets are S3-compatible object storage for images, documents, HTML, and video. You upload once, then serve files from a permanent CDN URL (public buckets) or from a time-limited signed URL (private buckets). In this guide we will create a bucket, upload files from the console, sync a local folder with the Rumpty CLI, and connect an SDK with access keys.
 
-Official product docs: [Buckets](https://docs.rumptycloud.com/buckets/introduction), [Create a Bucket](https://docs.rumptycloud.com/buckets/create-a-bucket), and [Uploading & Access Keys](https://docs.rumptycloud.com/buckets/uploading).
+Official product docs: [Buckets](https://rumptycloud.com/docs/buckets/introduction), [Create a Bucket](https://rumptycloud.com/docs/buckets/create-a-bucket), and [Uploading & Access Keys](https://rumptycloud.com/docs/buckets/uploading).
 
 ## What you will need
 
@@ -28,7 +28,7 @@ Before you begin, make sure you have:
 
 - A [RumptyCloud account](https://console.rumptycloud.com) and workspace
 - A few sample files to upload (an image is enough to follow along)
-- Optional: the [Rumpty CLI](https://docs.rumptycloud.com/cli/introduction) if you want to sync a folder from your terminal
+- Optional: the [Rumpty CLI](https://rumptycloud.com/docs/cli/introduction) if you want to sync a folder from your terminal
 - Optional: the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) or an S3 SDK if you want programmatic uploads
 
 ## 1. Create a bucket
@@ -158,7 +158,7 @@ rumpty sync ~/restored-photos my-backups --restore
 
 > Keys created by `sync` are cached in the CLI config directory. If you revoke a key in the console, the CLI mints a new one and retries. Revoke keys from the bucket's **Access keys** tab.
 
-Full reference: [Sync a Local Folder](https://docs.rumptycloud.com/cli/sync).
+Full reference: [Sync a Local Folder](https://rumptycloud.com/docs/cli/sync).
 
 ## 5. Create access keys and upload with an SDK
 
@@ -243,8 +243,8 @@ This removes the bucket, every object in it, and every access key. There is no u
 | Signed URL expired | Generate a new signed URL from the file inspector or from your server SDK. |
 | AWS CLI or SDK `NoSuchBucket` / auth errors | Use the **S3 bucket name** from the detail page (the `assets-...` identifier), endpoint `https://s3.rumptycloud.com`, path-style addressing, and a key that has not been revoked. |
 | `rumpty sync` fails after you revoked a key | Run the command again. The CLI should mint a new cached key. If it does not, create a key in **Access keys** and check you are logged in (`rumpty login`). |
-| Bucket creation stuck on **Creating** | Use **Refresh** on the detail page. If status stays **Failed**, try a different name and [check platform status](https://docs.rumptycloud.com/). |
+| Bucket creation stuck on **Creating** | Use **Refresh** on the detail page. If status stays **Failed**, try a different name and [check platform status](https://status.rumptycloud.com). |
 
 ## Conclusion
 
-You now have an S3-compatible RumptyCloud bucket you can fill from the console, the Rumpty CLI, or any S3 SDK. Public files live on a CDN URL under `https://assets.rumptycloud.app`; private files stay behind signed URLs. From here you can keep product images in a public bucket, park backups in a private one, and wire the same credentials into a [deployment](https://docs.rumptycloud.com/getting-started/introduction) or CI job.
+You now have an S3-compatible RumptyCloud bucket you can fill from the console, the Rumpty CLI, or any S3 SDK. Public files live on a CDN URL under `https://assets.rumptycloud.app`; private files stay behind signed URLs. From here you can keep product images in a public bucket, park backups in a private one, and wire the same credentials into a [deployment](https://rumptycloud.com/docs/getting-started/introduction) or CI job.

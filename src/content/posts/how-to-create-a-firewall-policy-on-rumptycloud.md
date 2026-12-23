@@ -22,7 +22,7 @@ RumptyCloud firewall policies are workspace-scoped allow lists. You create a pol
 
 This guide walks through creating a policy in the console, understanding the default SSH and HTTP rules, adding a tighter rule for Postgres, and attaching the policy to a VM and a database.
 
-Official reference: [Firewall Policies](https://docs.rumptycloud.com/firewall-policies/introduction/).
+Official reference: [Firewall Policies](https://rumptycloud.com/docs/firewall-policies/introduction).
 
 ## What you will need
 
@@ -195,4 +195,4 @@ Detach it from resources first if you only want to stop enforcement without dele
 
 You now have a firewall policy you can reuse across VMs and databases. The moving pieces stay the same every time: create the policy, keep or replace the default SSH and HTTP rules, add the ports you actually need, then attach the policy so default inbound deny turns on.
 
-From here, lock a [Postgres database](/blog/how-to-deploy-postgresql-database-rumptycloud/) down to a single [VM](/blog/how-to-spin-up-a-virtual-machine-on-rumptycloud/) private IP, or keep a wider policy on a web VM that still allows SSH and the default app port. Full field-level detail lives in the [allow rules](https://docs.rumptycloud.com/firewall-policies/allow-rules/) and [VM firewall](https://docs.rumptycloud.com/virtual-machines/firewall) docs.
+From here, lock a [Postgres database](/blog/how-to-deploy-postgresql-database-rumptycloud/) down to a single [VM](/blog/how-to-spin-up-a-virtual-machine-on-rumptycloud/) private IP, or keep a wider policy on a web VM that still allows SSH and the default app port. Full field-level detail lives in the [allow rules](https://rumptycloud.com/docs/firewall-policies/allow-rules) and [VM firewall](https://rumptycloud.com/docs/virtual-machines/firewall) docs.
