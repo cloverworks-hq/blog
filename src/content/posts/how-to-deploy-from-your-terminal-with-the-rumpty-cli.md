@@ -376,4 +376,4 @@ If you're not sure about a flag every command has its own help
 rumpty deploy --help
 ```
 
-For everything else check the [Rumpty CLI docs](https://docs.rumptycloud.com/cli/introduction).
+For everything else check the [Rumpty CLI docs](https://rumptycloud.com/docs/cli/introduction).

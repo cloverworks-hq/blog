@@ -295,4 +295,4 @@ The CLI is best at the repetitive stuff like deploying, sharing steps and automa
 
 So go ahead and open a terminal, run `rumpty --help` and try deploying something small. That's honestly the best way to learn it.
 
-Full docs are at [docs.rumptycloud.com/cli](https://docs.rumptycloud.com/cli/introduction).
+Full docs are at [rumptycloud.com/docs/cli](https://rumptycloud.com/docs/cli/introduction).

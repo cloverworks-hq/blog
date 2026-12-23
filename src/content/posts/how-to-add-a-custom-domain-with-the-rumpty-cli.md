@@ -68,7 +68,7 @@ It asks you to confirm before removing; `--yes` skips the prompt in scripts.
 
 ## Wrapping up
 
-The whole loop is four commands: `add` to register and get your records, create the DNS, `verify` to go live, `ls` to keep the picture straight. Between the CLI's explicit record list and its verify step, the usual custom-domain mystery shrinks to a checklist. The full command reference lives at [docs.rumptycloud.com](https://docs.rumptycloud.com/cli/introduction).
+The whole loop is four commands: `add` to register and get your records, create the DNS, `verify` to go live, `ls` to keep the picture straight. Between the CLI's explicit record list and its verify step, the usual custom-domain mystery shrinks to a checklist. The full command reference lives at [rumptycloud.com/docs](https://rumptycloud.com/docs/cli/introduction).
 ## About the author
 
 John Chinedu Enechukwu is a web3 builder, community leader and technical writer based in Nigeria. He is the founder of NextChain, a community that has onboarded more than 200 young Africans into emerging technology, the host of the weekly X Spaces show Encrypt*d Conversations, and the co-founder and CTO of PoulCheck, a WhatsApp-first AI screening service for Nigerian poultry farmers. He organizes tech events across Nigeria and writes about web3, AI and the tools builders actually use as [@The_Real_EJC](https://x.com/The_Real_EJC) on X.
